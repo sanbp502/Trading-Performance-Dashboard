@@ -2,6 +2,8 @@
 # Overview
 The project analyzes trading executions on gold futures. Power BI was used to transform the raw data into a dashboard of performance insights. The dashboard summarizes profitability, risk, trade behavior, and account growth in order to be able to monitor and implement changes on patterns reflected in the metrics akin to professional environments. The project demonstrates analytical thinking and data modeling to generate a visualization to influence business decisions, an applicable framework to larger datasets and varied industries.
 
+![Trading Performance Dashboard](Preview.png)
+
 # Dataset Description
 The dataset includes personal execution logs with the following values relevant for analysis:
 - Traded symbol
